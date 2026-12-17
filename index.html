@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prince Prajapati | DevOps Engineer</title>
+  <meta name="description" content="DevOps engineer working with AWS, Azure DevOps, GitLab, GitHub Actions, Jenkins, Docker, Kubernetes and Linux.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="devops.css">
+</head>
+
+<body>
+
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="#top">prince@devops<span>:~$</span></a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">Menu</button>
+      <nav aria-label="Main">
+        <ul id="navList">
+          <li><a href="#pipeline">Pipeline</a></li>
+          <li><a href="#toolchain">Toolchain</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#certificates">Certificates</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <h1>Prince Prajapati</h1>
+          <p class="role">DevOps engineer. I build, ship and monitor applications on AWS, Azure DevOps and on-prem Linux servers.</p>
+
+          <div class="terminal" aria-label="Terminal introduction">
+            <div class="terminal-bar">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <span class="terminal-title">bash — prince@devops</span>
+            </div>
+            <div class="terminal-body" id="term">
+              <!-- Static copy for visitors without JavaScript; the script replaces it with the typed version. -->
+              <span class="out"><span class="prompt">$</span> whoami</span>
+              <span class="out"><b>prince-prajapati</b></span>
+              <span class="out"><span class="prompt">$</span> cat stack.txt</span>
+              <span class="out"><b>aws azure-devops gitlab github-actions jenkins docker kubernetes linux</b></span>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <a class="btn primary" href="#contact">Get in touch</a>
+            <a class="btn" href="LUpdatedResume.pdf" download>Download CV</a>
+            <a class="btn" href="https://github.com/prince-8888" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn" href="https://www.linkedin.com/in/prince-prajapati-479684285/" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+
+        <figure class="hero-photo">
+          <img src="assets/profile.jpg" alt="Portrait of Prince Prajapati" width="360" height="360">
+          <figcaption><i>●</i> prince-prajapati / DevOps engineer</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Pipeline -->
+    <section id="pipeline">
+      <div class="wrap">
+        <div class="pipeline-head">
+          <div>
+            <h2>How I ship</h2>
+            <p class="lede">Every change goes through the same path: commit, build, test, scan, deploy. This is a demo run of that flow.</p>
+          </div>
+          <button class="btn" id="rerun" type="button">Run pipeline again</button>
+        </div>
+
+        <ol class="pipeline" id="pipelineStages" style="list-style:none;padding:0">
+          <li class="stage" data-stage="commit"><h3><span class="state"></span>Commit</h3><p>git push</p></li>
+          <li class="stage" data-stage="build"><h3><span class="state"></span>Build</h3><p>docker build</p></li>
+          <li class="stage" data-stage="test"><h3><span class="state"></span>Test</h3><p>unit + lint</p></li>
+          <li class="stage" data-stage="scan"><h3><span class="state"></span>Scan</h3><p>image + deps</p></li>
+          <li class="stage" data-stage="deploy"><h3><span class="state"></span>Deploy</h3><p>k8s rollout</p></li>
+        </ol>
+
+        <div class="log" id="log" role="log" aria-live="polite" aria-label="Pipeline output"></div>
+      </div>
+    </section>
+
+    <!-- Toolchain -->
+    <section id="toolchain">
+      <div class="wrap">
+        <h2>Toolchain</h2>
+        <p class="lede">The tools I work with, grouped by the job they do.</p>
+
+        <div class="tools">
+          <div class="tool-group">
+            <h3>cloud/</h3>
+            <p class="note">Hosting and infrastructure</p>
+            <ul class="chips"><li>AWS</li><li>Azure</li></ul>
+            <p class="sub">IAM · EC2 · S3 · VPC · Route 53 · CloudFormation · Lambda · RDS</p>
+          </div>
+
+          <div class="tool-group">
+            <h3>ci-cd/</h3>
+            <p class="note">Build and release automation</p>
+            <ul class="chips"><li>Azure DevOps</li><li>GitLab CI</li><li>GitHub Actions</li><li>Jenkins</li></ul>
+          </div>
+
+          <div class="tool-group">
+            <h3>source-control/</h3>
+            <p class="note">Code and collaboration</p>
+            <ul class="chips"><li>Git</li><li>GitHub</li><li>GitLab</li></ul>
+          </div>
+
+          <div class="tool-group">
+            <h3>containers/</h3>
+            <p class="note">Package and run workloads</p>
+            <ul class="chips"><li>Docker</li><li>Kubernetes</li><li>Docker Hub</li></ul>
+          </div>
+
+          <div class="tool-group">
+            <h3>systems/</h3>
+            <p class="note">Servers and scripting</p>
+            <ul class="chips"><li>Linux (RHEL)</li><li>Bash</li><li>Nginx</li><li>Python</li></ul>
+          </div>
+
+          <div class="tool-group">
+            <h3>observability/</h3>
+            <p class="note">Logs and monitoring</p>
+            <ul class="chips"><li>ELK Stack</li><li>Filebeat</li><li>Zabbix</li></ul>
+          </div>
+
+          <div class="tool-group wide">
+            <h3>data/ and app/</h3>
+            <p class="note">What I run, and where I started</p>
+            <ul class="chips">
+              <li>PostgreSQL</li><li>MongoDB</li><li>SQL</li><li>Node.js</li><li>Express</li><li>React</li><li>JavaScript</li><li>HTML</li><li>CSS</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work -->
+    <section id="work">
+      <div class="wrap">
+        <h2>What I work on</h2>
+        <p class="lede">Day-to-day DevOps work on production systems.</p>
+
+        <div class="work-list">
+          <article class="work">
+            <h3>Deployments and releases</h3>
+            <p>Packaging apps with Docker and deploying them through Azure DevOps and other CI/CD pipelines to AWS and on-prem Linux servers.</p>
+          </article>
+          <article class="work">
+            <h3>Security hardening</h3>
+            <p>Fixing findings from vulnerability and penetration tests: Nginx headers, server patching and safer defaults.</p>
+          </article>
+          <article class="work">
+            <h3>Logging and monitoring</h3>
+            <p>Setting up ELK and Filebeat for central logs, and Zabbix for checking the health of servers and databases.</p>
+          </article>
+          <article class="work">
+            <h3>Databases and storage</h3>
+            <p>PostgreSQL replication between primary and replica servers, and moving file storage from server disks to S3-compatible buckets.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured project -->
+    <section id="projects">
+      <div class="wrap">
+        <h2>Featured project</h2>
+        <p class="lede">A highly available, secure 3-tier web application designed and built on AWS.</p>
+
+        <article class="project">
+          <button type="button" class="project-diagram" data-full="assets/aws-3tier-architecture.png" aria-label="View the architecture diagram full size">
+            <img src="assets/aws-3tier-architecture.png" alt="Architecture diagram: users reach Route 53 and an Application Load Balancer, which sends traffic to EC2 instances in private subnets across two availability zones, backed by a Multi-AZ RDS MySQL database" loading="lazy">
+          </button>
+
+          <div class="project-body">
+            <h3>Enterprise 3-tier web application on AWS</h3>
+            <p>A Node.js application running across two Availability Zones. Users reach it over HTTPS through Route 53 and an Application Load Balancer. The app servers and the database sit in private subnets, so only the load balancer is exposed to the internet.</p>
+
+            <h4>How a request flows</h4>
+            <ol class="flow">
+              <li>User resolves the domain through <b>Route 53</b></li>
+              <li>HTTPS reaches the <b>Application Load Balancer</b> (certificate from ACM)</li>
+              <li>The ALB sends traffic to healthy <b>EC2</b> instances (Node.js + PM2) in private subnets</li>
+              <li>The app reads and writes to <b>RDS MySQL</b> (Multi-AZ, private)</li>
+              <li>DB credentials come from <b>Secrets Manager</b></li>
+              <li><b>Auto Scaling</b> replaces failed instances automatically</li>
+            </ol>
+          </div>
+        </article>
+
+        <div class="project-cols">
+          <div>
+            <h4>AWS services used</h4>
+            <ul class="chips">
+              <li>VPC</li><li>Route 53</li><li>ACM</li><li>Application Load Balancer</li><li>EC2</li>
+              <li>Auto Scaling Group</li><li>RDS MySQL</li><li>Secrets Manager</li><li>IAM</li><li>CloudWatch</li>
+            </ul>
+            <p class="sub">App layer: Node.js · PM2</p>
+          </div>
+          <div>
+            <h4>Security and reliability</h4>
+            <ul class="checks">
+              <li>Private subnets for the application and database</li>
+              <li>Security groups with least-privilege access</li>
+              <li>RDS is not publicly accessible</li>
+              <li>Database credentials stored in Secrets Manager</li>
+              <li>IAM role for instance access</li>
+              <li>HTTPS with an ACM certificate</li>
+              <li>Bastion host for admin access</li>
+              <li>Multi-AZ design for high availability</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certificates -->
+    <section id="certificates">
+      <div class="wrap">
+        <h2>Certificates</h2>
+        <p class="lede">Select a certificate to view it full size.</p>
+
+        <div class="certs">
+          <button type="button" data-full="assets/AWS_solutionArchitect.png"><img src="assets/AWS_solutionArchitect.png" alt="AWS Solutions Architecture job simulation certificate" loading="lazy"></button>
+          <button type="button" data-full="assets/awss.png"><img src="assets/awss.png" alt="AWS certificate" loading="lazy"></button>
+          <button type="button" data-full="assets/ProdgyC.png"><img src="assets/ProdgyC.png" alt="Prodigy InfoTech internship certificate" loading="lazy"></button>
+          <button type="button" data-full="assets/Deloitte.png"><img src="assets/Deloitte.png" alt="Deloitte job simulation certificate" loading="lazy"></button>
+          <button type="button" data-full="assets/Reliance.png"><img src="assets/Reliance.png" alt="Reliance certificate" loading="lazy"></button>
+          <button type="button" data-full="assets/flipkart.png"><img src="assets/flipkart.png" alt="Flipkart certificate" loading="lazy"></button>
+          <button type="button" data-full="assets/AccentureC.png"><img src="assets/AccentureC.png" alt="Accenture certificate" loading="lazy"></button>
+          <button type="button" data-full="assets/TataC.png"><img src="assets/TataC.png" alt="Tata certificate" loading="lazy"></button>
+        </div>
+
+        <dialog class="lightbox" id="lightbox" aria-label="Certificate">
+          <form method="dialog"><button class="btn">Close</button></form>
+          <img id="lightboxImg" alt="">
+        </dialog>
+      </div>
+    </section>
+
+    <!-- Earlier projects -->
+    <section id="earlier-projects">
+      <div class="wrap">
+        <h2>Earlier web projects</h2>
+        <p class="lede">I started in web development. These are the apps I built while learning.</p>
+
+        <ul class="legacy">
+          <li><img src="assets/zooom.webp" alt=""><div><a href="https://zoomclonefrontend-jnpc.onrender.com/" target="_blank" rel="noopener">Zoom clone</a><small>Real-time chat and video</small></div></li>
+          <li><img src="assets/apnaGhar.png" alt=""><div><a href="https://majorproject-vlhl.onrender.com/listings" target="_blank" rel="noopener">ApnaGhar</a><small>Airbnb-style MERN app with map</small></div></li>
+          <li><img src="zomatoClone/assets/images/logo.png" alt=""><div><a href="zomatoClone/index.html">Zomato clone</a><small>HTML and CSS layout</small></div></li>
+          <li><img src="assets/weather.png" alt=""><div><a href="weather.html">Weather app</a><small>JavaScript and a weather API</small></div></li>
+          <li><img src="assets/todologo.png" alt=""><div><a href="Todo.html">To-do list</a><small>JavaScript</small></div></li>
+          <li><img src="assets/simonsayslogo.webp" alt=""><div><a href="simonGame/Simon.html">Simon Says</a><small>JavaScript game</small></div></li>
+          <li><img src="assets/randomcolorimage.webp" alt=""><div><a href="randomcolor.html">Random color</a><small>JavaScript</small></div></li>
+          <li><img src="assets/randomdgogimage.jpg" alt=""><div><a href="randomDog.html">Random dog</a><small>JavaScript and an API</small></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- About + contact -->
+    <section id="contact">
+      <div class="wrap about-grid">
+        <div>
+          <h2>About</h2>
+          <p>I'm Prince, a DevOps engineer. I began with HTML, CSS and JavaScript, then built full-stack apps with React, Node.js and MongoDB. Deploying those apps pulled me toward infrastructure, and I moved into DevOps.</p>
+          <p>I studied BSc Information Technology at Sanpada College of Commerce and Technology (2023–2026), and I keep learning Kubernetes and cloud by building practice clusters.</p>
+          <p>This site is plain HTML, CSS and JavaScript, so it can be hosted anywhere.</p>
+          <div class="links">
+            <a href="https://github.com/prince-8888" target="_blank" rel="noopener">github.com/prince-8888</a>
+            <a href="https://www.linkedin.com/in/prince-prajapati-479684285/" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+
+        <div>
+          <h2>Contact</h2>
+          <form class="contact" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="81eeae94-ad90-4509-be0a-2439cb9b3e6a">
+            <label>Name<input type="text" name="name" autocomplete="name" required></label>
+            <label>Email<input type="email" name="email" autocomplete="email" required></label>
+            <label>Mobile number<input type="tel" name="Mobile Number" autocomplete="tel"></label>
+            <label>Message<textarea name="message" required></textarea></label>
+            <div class="btn-row" style="margin-top:0">
+              <button class="btn primary" type="submit">Send message</button>
+              <button class="btn" type="reset">Clear form</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">Prince Prajapati · DevOps engineer · Built with plain HTML, CSS and JavaScript.</div>
+  </footer>
+
+  <script src="devops.js"></script>
+</body>
+
+</html>
